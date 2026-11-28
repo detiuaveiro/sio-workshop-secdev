@@ -1,0 +1,6 @@
+fileignoreconfig:
+- filename: .github/workflows/build.yml
+  checksum: e4306c7067e7823a2ecc810f358b141a19ef960ec966f093e3e685a0ce67dbb0
+- filename: sonar-project.properties
+  checksum: 51dbfe131813282a38cdf0173e3da4fad85dceafce25bd47b421226143d48dc7
+version: "1.0"
